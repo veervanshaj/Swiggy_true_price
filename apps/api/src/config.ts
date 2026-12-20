@@ -21,6 +21,5 @@ export const config = {
   swiggyClientId: process.env.SWIGGY_CLIENT_ID?.trim() || "",
   sessionSecret: process.env.SESSION_SECRET ?? "dev-fallback-secret-32-bytes-minimum!!",
   defaultPlatformFee: Number(process.env.DEFAULT_PLATFORM_FEE ?? 10),
-  defaultEcoSaverDiscount: Number(process.env.DEFAULT_ECO_SAVER_DISCOUNT ?? 10),
-  enableTruePriceMcp: (process.env.ENABLE_TRUEPRICE_MCP ?? "true").toLowerCase() !== "false"
+  defaultEcoSaverDiscount: Number(process.env.DEFAULT_ECO_SAVER_DISCOUNT ?? 10)
 };
