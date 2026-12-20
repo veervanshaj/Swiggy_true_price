@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --swiggy-orange: #fc8019;
+  --swiggy-orange-hover: #e56d0b;
+  --swiggy-orange-soft: #fff4ec;
+  --savings-green: #1ba672;
+  --savings-green-soft: #ecfdf5;
+  --dineout-plum: #5d1049;
+  --dineout-plum-soft: #fdf2f8;
+  --canvas-bg: #f8f9fa;
+  --surface-card: #ffffff;
+  --border-subtle: #e8eaed;
+  --ink-primary: #1c1c1c;
+  --ink-secondary: #535665;
+  --ink-muted: #7e808c;
+  --danger-red: #e23744;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--canvas-bg);
+  color: var(--ink-primary);
+}
+
+.tabular-rupee {
+  font-variant-numeric: tabular-nums;
+}

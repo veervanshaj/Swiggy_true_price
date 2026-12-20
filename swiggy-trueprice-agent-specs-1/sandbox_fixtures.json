@@ -1,0 +1,917 @@
+{
+  "campusPresets": [
+    {
+      "campusId": "chitkara-pb",
+      "label": "Chitkara University Gate 1, Rajpura",
+      "latitude": 30.5161,
+      "longitude": 76.6598,
+      "defaultAddressId": "addr_campus_gate_1"
+    },
+    {
+      "campusId": "chandigarh-sec14",
+      "label": "Panjab University Hostel Block, Sector 14",
+      "latitude": 30.7605,
+      "longitude": 76.7654,
+      "defaultAddressId": "addr_pu_hostel_4"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "label": "Veg pizza & fries under ₹200",
+      "query": "veg pizza and fries under ₹200"
+    },
+    {
+      "label": "Chicken biryani & coke under ₹220",
+      "query": "chicken biryani and coke under ₹220"
+    },
+    {
+      "label": "Paneer roll & cold coffee under ₹160",
+      "query": "paneer roll and cold coffee under ₹160"
+    },
+    {
+      "label": "2 veg burgers & fries under ₹250",
+      "query": "2 veg burgers and fries under ₹250"
+    },
+    {
+      "label": "Roll & pizza under ₹250",
+      "query": "roll and pizza under ₹250"
+    },
+    {
+      "label": "Sushi & matcha under ₹150",
+      "query": "sushi and matcha under ₹150"
+    }
+  ],
+  "foodRestaurants": [
+    {
+      "id": "rest_ovenstory_01",
+      "name": "OvenStory Campus Express",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Pizzas",
+        "Fast Food",
+        "Italian"
+      ],
+      "locality": "Campus Food Plaza",
+      "distanceKm": 2.4,
+      "etaMins": 28,
+      "rating": 4.4,
+      "ratingCount": 1420,
+      "packagingFee": 15,
+      "deliveryFeeBase": 29,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "CAMPUS70",
+          "title": "Flat ₹70 OFF on orders above ₹199 (Student Rewards)",
+          "type": "FLAT",
+          "flatAmount": 70,
+          "minOrderValue": 199,
+          "applicable": true,
+          "source": "STUDENT_REWARDS",
+          "paymentConstraint": "ANY"
+        },
+        {
+          "code": "OVEN50",
+          "title": "Flat ₹50 OFF on orders above ₹179",
+          "type": "FLAT",
+          "flatAmount": 50,
+          "minOrderValue": 179,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        },
+        {
+          "code": "OVEN40",
+          "title": "Flat ₹40 OFF on single pizzas above ₹129",
+          "type": "FLAT",
+          "flatAmount": 40,
+          "minOrderValue": 129,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_os_margherita",
+          "name": "Margherita Personal Pizza (7 inch)",
+          "price": 139,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.3,
+          "isComboSku": false,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "margherita",
+            "cheese pizza"
+          ]
+        },
+        {
+          "menuItemId": "item_os_peri_fries",
+          "name": "Peri-Peri Crinkle Fries",
+          "price": 69,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.3,
+          "isComboSku": false,
+          "tags": [
+            "fries",
+            "french fries",
+            "peri peri fries"
+          ]
+        },
+        {
+          "menuItemId": "item_os_garlic_bread",
+          "name": "Cheesy Garlic Bread",
+          "price": 99,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.2,
+          "isComboSku": false,
+          "tags": [
+            "garlic bread",
+            "sides"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_lapinoz_02",
+      "name": "La Pino'z Student Hub",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Pizzas",
+        "Pastas",
+        "Beverages"
+      ],
+      "locality": "Highway Market",
+      "distanceKm": 1.9,
+      "etaMins": 31,
+      "rating": 4.2,
+      "ratingCount": 890,
+      "packagingFee": 12,
+      "deliveryFeeBase": 24,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "TRYNEW",
+          "title": "Flat ₹40 OFF on orders above ₹159",
+          "type": "FLAT",
+          "flatAmount": 40,
+          "minOrderValue": 159,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_lp_combo_pf",
+          "name": "Classic Cheese Pizza + Salted Fries Value Combo",
+          "price": 189,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.1,
+          "isComboSku": true,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "cheese pizza",
+            "fries",
+            "french fries",
+            "combo"
+          ]
+        },
+        {
+          "menuItemId": "item_lp_corn_pizza",
+          "name": "Sweet Corn & Cheese Pizza",
+          "price": 149,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.1,
+          "isComboSku": false,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "corn pizza"
+          ]
+        },
+        {
+          "menuItemId": "item_lp_salted_fries",
+          "name": "Salted Classic Fries",
+          "price": 65,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.0,
+          "isComboSku": false,
+          "tags": [
+            "fries",
+            "french fries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_budgetbite_03",
+      "name": "Budget Bite Cafe",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "locality": "Hostel Back Gate",
+      "distanceKm": 1.2,
+      "etaMins": 38,
+      "rating": 3.5,
+      "ratingCount": 64,
+      "packagingFee": 8,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": true,
+      "coupons": [
+        {
+          "code": "SAVE15",
+          "title": "Flat ₹15 OFF on orders above ₹99",
+          "type": "FLAT",
+          "flatAmount": 15,
+          "minOrderValue": 99,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_bb_mini_pizza",
+          "name": "Mini Bread Pizza",
+          "price": 79,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 3.4,
+          "isComboSku": false,
+          "tags": [
+            "pizza",
+            "veg pizza"
+          ]
+        },
+        {
+          "menuItemId": "item_bb_plain_fries",
+          "name": "Small Plain Fries",
+          "price": 45,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 3.4,
+          "isComboSku": false,
+          "tags": [
+            "fries",
+            "french fries"
+          ]
+        },
+        {
+          "menuItemId": "item_bb_paneer_roll",
+          "name": "Paneer Tikka Budget Roll",
+          "price": 65,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 3.5,
+          "isComboSku": false,
+          "tags": [
+            "roll",
+            "veg roll",
+            "paneer roll",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_dominos_04",
+      "name": "Domino's Pizza",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Pizzas",
+        "Italian",
+        "Desserts"
+      ],
+      "locality": "Main Highway Plaza",
+      "distanceKm": 2.6,
+      "etaMins": 24,
+      "rating": 4.5,
+      "ratingCount": 3200,
+      "packagingFee": 14,
+      "deliveryFeeBase": 29,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "DOM80",
+          "title": "Flat ₹80 OFF on orders above ₹230 (UPI Offer)",
+          "type": "FLAT",
+          "flatAmount": 80,
+          "minOrderValue": 230,
+          "applicable": true,
+          "source": "PAYMENT_PROMO",
+          "paymentConstraint": "UPI_ONLY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_dom_farmhouse",
+          "name": "Farmhouse Regular Pizza",
+          "price": 159,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.5,
+          "isComboSku": false,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "farmhouse"
+          ]
+        },
+        {
+          "menuItemId": "item_dom_fries",
+          "name": "Classic Crinkle Fries",
+          "price": 79,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.5,
+          "isComboSku": false,
+          "tags": [
+            "fries",
+            "french fries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_behrouz_05",
+      "name": "Behrouz Student Bowls",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Biryani",
+        "Mughlai",
+        "North Indian"
+      ],
+      "locality": "Campus Food Plaza",
+      "distanceKm": 2.1,
+      "etaMins": 26,
+      "rating": 4.4,
+      "ratingCount": 1950,
+      "packagingFee": 15,
+      "deliveryFeeBase": 29,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "BIRYANI60",
+          "title": "Flat ₹60 OFF on orders above ₹199 (Student Rewards)",
+          "type": "FLAT",
+          "flatAmount": 60,
+          "minOrderValue": 199,
+          "applicable": true,
+          "source": "STUDENT_REWARDS",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_bh_ch_biryani",
+          "name": "Dum Gosht Chicken Biryani Mini Bowl",
+          "price": 179,
+          "isVeg": false,
+          "inStock": 1,
+          "itemRating": 4.5,
+          "isComboSku": false,
+          "tags": [
+            "biryani",
+            "chicken biryani",
+            "chicken"
+          ]
+        },
+        {
+          "menuItemId": "item_bh_coke",
+          "name": "Coca-Cola Can (300ml)",
+          "price": 40,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.3,
+          "isComboSku": false,
+          "tags": [
+            "coke",
+            "coca cola",
+            "cola",
+            "cold drink"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_zaika_06",
+      "name": "Campus Zaika Biryani House",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Biryani",
+        "North Indian"
+      ],
+      "locality": "University Road",
+      "distanceKm": 1.6,
+      "etaMins": 29,
+      "rating": 4.1,
+      "ratingCount": 620,
+      "packagingFee": 10,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "ZAIKA40",
+          "title": "Flat ₹40 OFF on orders above ₹179",
+          "type": "FLAT",
+          "flatAmount": 40,
+          "minOrderValue": 179,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_zk_combo_bc",
+          "name": "Hyderabadi Chicken Biryani + Chilled Coke Combo",
+          "price": 199,
+          "isVeg": false,
+          "inStock": 1,
+          "itemRating": 4.1,
+          "isComboSku": true,
+          "tags": [
+            "biryani",
+            "chicken biryani",
+            "coke",
+            "cola",
+            "combo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_faasos_07",
+      "name": "Faasos Campus Wraps",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Rolls & Wraps",
+        "Beverages",
+        "Fast Food"
+      ],
+      "locality": "Campus Food Plaza",
+      "distanceKm": 1.5,
+      "etaMins": 23,
+      "rating": 4.3,
+      "ratingCount": 1240,
+      "packagingFee": 10,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": true,
+      "coupons": [
+        {
+          "code": "STUDENT45",
+          "title": "Flat ₹45 OFF on orders above ₹149 (Student Rewards)",
+          "type": "FLAT",
+          "flatAmount": 45,
+          "minOrderValue": 149,
+          "applicable": true,
+          "source": "STUDENT_REWARDS",
+          "paymentConstraint": "ANY"
+        },
+        {
+          "code": "ROLL25",
+          "title": "Flat ₹25 OFF on single rolls above ₹89",
+          "type": "FLAT",
+          "flatAmount": 25,
+          "minOrderValue": 89,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_fs_paneer_roll",
+          "name": "Bhuna Paneer Tikka Roll",
+          "price": 99,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.3,
+          "isComboSku": false,
+          "tags": [
+            "paneer roll",
+            "roll",
+            "wrap",
+            "paneer"
+          ]
+        },
+        {
+          "menuItemId": "item_fs_cold_coffee",
+          "name": "Classic Hazelnut Cold Coffee (250ml)",
+          "price": 59,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.2,
+          "isComboSku": false,
+          "tags": [
+            "cold coffee",
+            "coffee",
+            "beverage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_burgersingh_08",
+      "name": "Burger Singh Campus",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Burgers",
+        "Fast Food",
+        "American"
+      ],
+      "locality": "Main Highway Plaza",
+      "distanceKm": 1.8,
+      "etaMins": 25,
+      "rating": 4.3,
+      "ratingCount": 1680,
+      "packagingFee": 14,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "SINGH60",
+          "title": "Flat ₹60 OFF on orders above ₹229 (Student Rewards)",
+          "type": "FLAT",
+          "flatAmount": 60,
+          "minOrderValue": 229,
+          "applicable": true,
+          "source": "STUDENT_REWARDS",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_bs_veg_burger",
+          "name": "Junior Udta Punjab Veg Burger",
+          "price": 89,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.4,
+          "isComboSku": false,
+          "tags": [
+            "burger",
+            "veg burger",
+            "burgers"
+          ]
+        },
+        {
+          "menuItemId": "item_bs_fries",
+          "name": "Dilli-6 Masala Fries",
+          "price": 75,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.3,
+          "isComboSku": false,
+          "tags": [
+            "fries",
+            "french fries",
+            "masala fries"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_rollexpress_09",
+      "name": "Roll Express Hub",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Rolls & Wraps",
+        "Fast Food"
+      ],
+      "locality": "Hostel Gate Market",
+      "distanceKm": 1.3,
+      "etaMins": 22,
+      "rating": 4.0,
+      "ratingCount": 410,
+      "packagingFee": 8,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": true,
+      "coupons": [
+        {
+          "code": "ROLL15",
+          "title": "Flat ₹15 OFF on rolls above ₹65",
+          "type": "FLAT",
+          "flatAmount": 15,
+          "minOrderValue": 65,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_re_veg_roll",
+          "name": "Classic Veg Paneer Roll",
+          "price": 69,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.0,
+          "isComboSku": false,
+          "tags": [
+            "roll",
+            "veg roll",
+            "paneer roll",
+            "wrap"
+          ]
+        },
+        {
+          "menuItemId": "item_re_corn_roll",
+          "name": "Cheese Corn Kathi Roll",
+          "price": 89,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.1,
+          "isComboSku": false,
+          "tags": [
+            "roll",
+            "veg roll",
+            "wrap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rest_rollcrust_10",
+      "name": "Roll & Crust Bistro",
+      "availabilityStatus": "OPEN",
+      "cuisines": [
+        "Pizzas",
+        "Rolls & Wraps",
+        "Cafe"
+      ],
+      "locality": "University Plaza",
+      "distanceKm": 1.7,
+      "etaMins": 27,
+      "rating": 4.2,
+      "ratingCount": 780,
+      "packagingFee": 12,
+      "deliveryFeeBase": 22,
+      "is99StoreMatch": false,
+      "coupons": [
+        {
+          "code": "BISTRO50",
+          "title": "Flat ₹50 OFF on orders above ₹219",
+          "type": "FLAT",
+          "flatAmount": 50,
+          "minOrderValue": 219,
+          "applicable": true,
+          "source": "RESTAURANT",
+          "paymentConstraint": "ANY"
+        }
+      ],
+      "menu": [
+        {
+          "menuItemId": "item_rc_roll",
+          "name": "Tandoori Paneer Tikka Roll",
+          "price": 99,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.2,
+          "isComboSku": false,
+          "tags": [
+            "roll",
+            "veg roll",
+            "paneer roll",
+            "wrap"
+          ]
+        },
+        {
+          "menuItemId": "item_rc_pizza",
+          "name": "Classic Mozzarella Pizza (7 inch)",
+          "price": 139,
+          "isVeg": true,
+          "inStock": 1,
+          "itemRating": 4.2,
+          "isComboSku": false,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "cheese pizza"
+          ]
+        }
+      ]
+    }
+  ],
+  "dineoutVenues": [
+    {
+      "id": "do_crust_patio_01",
+      "name": "The Crust Patio",
+      "locality": "Opposite Campus Gate 2",
+      "area": "Rajpura Campus Strip",
+      "distanceKm": 0.6,
+      "walkTimeMins": 8,
+      "rating": 4.5,
+      "ratingCount": 1180,
+      "cuisines": [
+        "Pizzas",
+        "Cafe",
+        "Italian",
+        "Fast Food"
+      ],
+      "costForTwo": "₹400 for two",
+      "offerTitle": "Flat 25% Off Total Bill (Dineout + Student Rewards)",
+      "discountPercent": 25,
+      "menuItems": [
+        {
+          "name": "Wood-Fired Margherita Pizza",
+          "price": 149,
+          "isVeg": true,
+          "tags": [
+            "pizza",
+            "veg pizza",
+            "margherita"
+          ]
+        },
+        {
+          "name": "Cajun Spiced Fries",
+          "price": 79,
+          "isVeg": true,
+          "tags": [
+            "fries",
+            "french fries"
+          ]
+        },
+        {
+          "name": "Cold Brew Coffee",
+          "price": 89,
+          "isVeg": true,
+          "tags": [
+            "cold coffee",
+            "coffee"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "slotId": "slot_cp_1930",
+          "itemId": "deal_cp_free_25",
+          "displayTime": "7:30 PM",
+          "reservationTime": "19:30",
+          "isFree": true,
+          "availableInventory": 6
+        },
+        {
+          "slotId": "slot_cp_2000",
+          "itemId": "deal_cp_free_25",
+          "displayTime": "8:00 PM",
+          "reservationTime": "20:00",
+          "isFree": true,
+          "availableInventory": 4
+        }
+      ]
+    },
+    {
+      "id": "do_nizams_courtyard_02",
+      "name": "Nizam's Courtyard",
+      "locality": "University Market Lane",
+      "area": "Rajpura Campus Strip",
+      "distanceKm": 0.9,
+      "walkTimeMins": 11,
+      "rating": 4.3,
+      "ratingCount": 740,
+      "cuisines": [
+        "Biryani",
+        "Mughlai",
+        "North Indian"
+      ],
+      "costForTwo": "₹450 for two",
+      "offerTitle": "Flat 20% Off Total Bill (Swiggy Dineout)",
+      "discountPercent": 20,
+      "menuItems": [
+        {
+          "name": "Hyderabadi Chicken Dum Biryani",
+          "price": 185,
+          "isVeg": false,
+          "tags": [
+            "biryani",
+            "chicken biryani"
+          ]
+        },
+        {
+          "name": "Chilled Coke (300ml)",
+          "price": 45,
+          "isVeg": true,
+          "tags": [
+            "coke",
+            "cola"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "slotId": "slot_nc_1945",
+          "itemId": "deal_nc_free_20",
+          "displayTime": "7:45 PM",
+          "reservationTime": "19:45",
+          "isFree": true,
+          "availableInventory": 5
+        }
+      ]
+    },
+    {
+      "id": "do_brewandbun_03",
+      "name": "Brew & Bun Student Cafe",
+      "locality": "Campus Plaza Walk",
+      "area": "Rajpura Campus Strip",
+      "distanceKm": 0.5,
+      "walkTimeMins": 6,
+      "rating": 4.4,
+      "ratingCount": 520,
+      "cuisines": [
+        "Burgers",
+        "Cafe",
+        "Rolls & Wraps"
+      ],
+      "costForTwo": "₹350 for two",
+      "offerTitle": "Flat 20% Off Total Bill (Dineout Student Perk)",
+      "discountPercent": 20,
+      "menuItems": [
+        {
+          "name": "Smoky Paneer Roll",
+          "price": 95,
+          "isVeg": true,
+          "tags": [
+            "paneer roll",
+            "roll"
+          ]
+        },
+        {
+          "name": "Iced Mocha Cold Coffee",
+          "price": 75,
+          "isVeg": true,
+          "tags": [
+            "cold coffee",
+            "coffee"
+          ]
+        },
+        {
+          "name": "Crispy Herb Veg Burger",
+          "price": 95,
+          "isVeg": true,
+          "tags": [
+            "burger",
+            "veg burger",
+            "burgers"
+          ]
+        },
+        {
+          "name": "Peri-Peri Fries",
+          "price": 69,
+          "isVeg": true,
+          "tags": [
+            "fries",
+            "french fries"
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "slotId": "slot_bb_1915",
+          "itemId": "deal_bb_free_20",
+          "displayTime": "7:15 PM",
+          "reservationTime": "19:15",
+          "isFree": true,
+          "availableInventory": 8
+        }
+      ]
+    }
+  ],
+  "savedAddresses": [
+    {
+      "id": "addr_campus_gate_1",
+      "addressLine": "Olive Greens Hostel, Gate 1, Chitkara University, Rajpura, Punjab 140401",
+      "phoneNumber": "+919800000001",
+      "addressCategory": "HOME",
+      "addressTag": "Campus Hostel",
+      "isDefault": true
+    },
+    {
+      "id": "addr_campus_lib_02",
+      "addressLine": "Turing Block Library Entrance, Chitkara University, Rajpura, Punjab 140401",
+      "phoneNumber": "+919800000001",
+      "addressCategory": "WORK",
+      "addressTag": "Campus Lab",
+      "isDefault": false
+    },
+    {
+      "id": "addr_pu_hostel_4",
+      "addressLine": "Boys Hostel No. 4, Panjab University, Sector 14, Chandigarh 160014",
+      "phoneNumber": "+919800000001",
+      "addressCategory": "FRIENDS_AND_FAMILY",
+      "addressTag": "Chandigarh Friend",
+      "isDefault": false
+    }
+  ]
+}
