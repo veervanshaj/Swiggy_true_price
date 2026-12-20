@@ -80,6 +80,7 @@ Multi-item AI budget & quality finder built on top of **Swiggy Food MCP** and **
 
 ## Key API Endpoints
 
+- `POST /mcp` — Stateless zero-login **TruePrice Math Engine MCP Server** (Option 2; toggle via `ENABLE_TRUEPRICE_MCP=false`). See [`docs/TRUEPRICE_MCP_CONNECT.md`](docs/TRUEPRICE_MCP_CONNECT.md) for Claude/ChatGPT/VS Code setup and instant rollback steps.
 - `GET /api/health`
 - `GET /api/trueprice/addresses?mode=SANDBOX|LIVE_MCP&page=1`
 - `POST /api/trueprice/addresses` | `DELETE /api/trueprice/addresses/:addressId`

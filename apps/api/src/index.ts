@@ -1,10 +1,12 @@
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import cors from "cors";
 import express from "express";
 import { config } from "./config.js";
 import { swiggyOAuthManager } from "./mcp/oauthManager.js";
+import { createTruePriceMcpServer } from "./mcp/truePriceMcpServer.js";
 import { isLocalMcpServerAvailable } from "./orchestrator/truePriceOrchestrator.js";
 import { authRouter } from "./routes/authRoutes.js";
 import { truePriceRouter } from "./routes/truePriceRoutes.js";
@@ -21,6 +23,59 @@ export function createApp() {
   const app = express();
 
   app.set("trust proxy", 1);
+
+  const isTruePriceMcpEnabled = () =>
+    (process.env.ENABLE_TRUEPRICE_MCP ?? (config.enableTruePriceMcp ? "true" : "false")).toLowerCase() !== "false";
+
+  // Isolated, stateless, zero-cookie TruePrice Math Engine MCP endpoint (toggle via ENABLE_TRUEPRICE_MCP)
+  const mcpCors = cors({
+    origin: "*",
+    methods: ["POST", "GET", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "Accept", "Mcp-Session-Id", "MCP-Protocol-Version"]
+  });
+  app.options("/mcp", mcpCors);
+  app.post("/mcp", mcpCors, express.json({ limit: "2mb" }), async (req, res) => {
+    if (!isTruePriceMcpEnabled()) {
+      res.status(404).json({ error: "TruePrice MCP endpoint is disabled (ENABLE_TRUEPRICE_MCP=false)." });
+      return;
+    }
+    const server = createTruePriceMcpServer();
+    const transport = new StreamableHTTPServerTransport({
+      sessionIdGenerator: undefined,
+      enableJsonResponse: true
+    });
+    res.on("close", () => {
+      void transport.close();
+      void server.close();
+    });
+    try {
+      await server.connect(transport);
+      await transport.handleRequest(req, res, req.body);
+    } catch (err) {
+      if (!res.headersSent) {
+        res.status(500).json({
+          jsonrpc: "2.0",
+          error: {
+            code: -32603,
+            message: err instanceof Error ? err.message : "Internal TruePrice MCP error"
+          },
+          id: null
+        });
+      }
+    }
+  });
+  app.all("/mcp", mcpCors, (_req, res) => {
+    if (!isTruePriceMcpEnabled()) {
+      res.status(404).json({ error: "TruePrice MCP endpoint is disabled (ENABLE_TRUEPRICE_MCP=false)." });
+      return;
+    }
+    res.status(405).json({
+      jsonrpc: "2.0",
+      error: { code: -32000, message: "Stateless Streamable HTTP MCP accepts POST /mcp only." },
+      id: null
+    });
+  });
+
   app.use(
     cors({
       origin: (origin, callback) => {
@@ -74,6 +129,8 @@ export function createApp() {
       localMcpConnected,
       geminiConfigured: Boolean(config.geminiApiKey),
       sessionStorageMode: "ENCRYPTED_CHUNKED_HTTPONLY_COOKIES",
+      truePriceMcpEnabled: isTruePriceMcpEnabled(),
+      truePriceMcpEndpoint: isTruePriceMcpEnabled() ? "/mcp" : null,
       servers: {
         food: config.swiggyFoodMcpUrl,
         dineout: config.swiggyDineoutMcpUrl,
@@ -95,7 +152,7 @@ export function createApp() {
   if (webDistDir) {
     app.use(express.static(webDistDir, { index: false }));
     app.get("*", (req, res, next) => {
-      if (req.path.startsWith("/api/")) {
+      if (req.path.startsWith("/api/") || req.path === "/mcp") {
         next();
         return;
       }
